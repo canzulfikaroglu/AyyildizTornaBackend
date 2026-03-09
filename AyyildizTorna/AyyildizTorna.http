@@ -1,0 +1,6 @@
+@AyyildizTorna_HostAddress = http://localhost:5194
+
+GET {{AyyildizTorna_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
